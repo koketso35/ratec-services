@@ -1,0 +1,6 @@
+{
+  "name": "Ratec Services",
+  "description": "24/7 mining equipment supply, repairs, maintenance, parts, and urgent breakdown support in Burgersfort and Steelpoort.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-charcoal-900: #141618;
+  --color-charcoal-800: #232629;
+  --color-charcoal-700: #444749;
+  --color-surface-page: #FFFFFF;
+  --color-surface-low: #F4F5F7;
+  --color-surface-border: #D5D8DC;
+  --color-safety-amber: #FDC425;
+  --color-on-safety-amber: #141618;
+  --color-gold-rich: #B47800;
+  --color-gold-deep: #7A4F00;
+  --color-burnt-orange: #C2410C;
+  --color-burnt-orange-dark: #9B2F00;
+  --color-inverse-on-surface: #EFF1F3;
+  --color-muted-surface-text: #52565A;
+  --color-outline-subtle: #D5D8DC;
+  --color-outline-field: #75777A;
+  --color-whatsapp: #006D30;
+  --color-on-whatsapp: #FFFFFF;
+  --color-whatsapp-container: #C5FFCA;
+  --color-on-whatsapp-container: #00210A;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --font-display: "Oswald", sans-serif;
+  --font-body: "Commissioner", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+}
+
+@layer utilities {
+  .clip-hex {
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+  }
+
+  .clip-hero-photo {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 78%);
+  }
+
+  .clip-diagonal-band {
+    clip-path: polygon(0 0, 100% 8%, 100% 88%, 0 100%);
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
