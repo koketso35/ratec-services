@@ -1,3 +1,8 @@
+import workshopBannerFallback from '../assets/images/ratec_workshop_banner_1797178005120.jpg';
+import technicianPhoto from '../assets/images/technician_onsite_support_1797178005851.jpg';
+import heavyPlantPhoto from '../assets/images/heavy_mining_plant_1797178008183.jpg';
+import yardDepotPhoto from '../assets/images/burgersfort_yard_depot_1797178006575.jpg';
+
 export type ServiceCategory =
   | 'Machine Repairs'
   | 'Attachment Design & Manufacture'
@@ -45,10 +50,10 @@ export const COMPANY_INFO = {
 export const MEDIA_ASSETS = {
   workshopBannerPrimary:
     'https://lh3.googleusercontent.com/aida/ALJJyrCTNHnHjrCDpWp_Hr7vJQmCcRSLCmi8XRErDoXetQKPhraLTSRUKDktc2WPJCSyD60-uNwPht1jPHB8BIhcovg9q07nf_xzYKvwVlzalq3S3WSi7YL1rw-PE_40eopn3DVjxqB7yd5FWvefO_rVlDf4WYQFOj4HZEcafJpTg6Wg0gB9cpRUeyI7KmWcF1wi87bn11x0Mvzm_dnDkz9X3wNKdDJPqdO8L2l_k9yYF_7SJ6EXPE0qpjAWbQ',
-  workshopBannerFallback: '/src/assets/images/ratec_workshop_banner_1797178005120.jpg',
-  technicianPhoto: '/src/assets/images/technician_onsite_support_1797178005851.jpg',
-  heavyPlantPhoto: '/src/assets/images/heavy_mining_plant_1797178008183.jpg',
-  yardDepotPhoto: '/src/assets/images/burgersfort_yard_depot_1797178006575.jpg',
+  workshopBannerFallback,
+  technicianPhoto,
+  heavyPlantPhoto,
+  yardDepotPhoto,
 } as const;
 
 export const EXPERTISE_DISCIPLINES = [
